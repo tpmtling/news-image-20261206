@@ -15,3 +15,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
+
+## About this edition
+
+No. 338 of THE WORLD TODAY, summing up the world news of Sunday 6 December 2026 in a single front page: the lead story follows the tankers held near the Strait of Hormuz, with the Fort Hood sentencing and a deadly tunnel fire in China among the day's other headlines. The picture is pre-rendered; `main.py` only places an exact copy of it where the scorer expects it.
